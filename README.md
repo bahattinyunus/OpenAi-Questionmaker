@@ -92,3 +92,7 @@ Lütfen `CONTRIBUTING.md` dosyasına bakın.
 ## 📄 Lisans
 
 Bu proje **MIT Lisansı** altındadır. Detaylar için `LICENSE` dosyasına bakınız.
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
